@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   color-scheme: light;
   --ink: #15382d;
   --muted: #496457;
@@ -124,6 +124,17 @@ h2 { margin-bottom: 1rem; font-size: clamp(2rem, 4vw, 3rem); }
   color: #21513d;
 }
 .app-icon.second { background: #e6f5bf; color: #415b1b; }
+.app-icon.third { background: #d7eee8; color: #21594e; }
+.play-mark {
+  width: 0;
+  height: 0;
+  border-top: .65rem solid transparent;
+  border-bottom: .65rem solid transparent;
+  border-left: 1rem solid currentColor;
+  margin-left: .2rem;
+}
+.app-description { color: var(--muted); line-height: 1.55; margin-bottom: 1.5rem; }
+.download-version { color: var(--muted); margin-top: .85rem; }
 .detail { min-height: min(65vh, 38rem); display: grid; place-items: center; padding-block: 2rem; }
 .download { width: min(100%, 43rem); padding: clamp(2rem, 7vw, 4.5rem); text-align: center; }
 .download h1 { font-size: clamp(2.75rem, 8vw, 5rem); margin: 1rem 0 1.5rem; }
